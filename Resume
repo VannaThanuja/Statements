@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Vanna Thanuja - Resume</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root { --text:#1b1b1b; --muted:#555; --accent:#0a66c2; }
+    body { font-family: Arial, Helvetica, sans-serif; color: var(--text); margin: 40px; line-height: 1.5; }
+    h1, h2 { margin: 0 0 8px 0; }
+    h1 { font-size: 24px; }
+    h2 { font-size: 16px; text-transform: uppercase; letter-spacing: 0.5px; margin-top: 22px; }
+    .header { display: flex; flex-wrap: wrap; justify-content: space-between; border-bottom: 2px solid #eee; padding-bottom: 10px; margin-bottom: 20px; }
+    .contact { font-size: 14px; color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; }
+    ul { margin: 8px 0 0 18px; }
+    li { margin-bottom: 6px; }
+    .section { margin-bottom: 16px; }
+    .role { display: flex; justify-content: space-between; font-weight: bold; }
+    .subtle { color: var(--muted); font-weight: normal; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div>
+      <h1>Vanna Thanuja</h1>
+      <div class="contact">
+        Email: <a href="mailto:vannathanuja3119@gmail.com">vannathanuja3119@gmail.com</a> |
+        Mobile: +91 9347459270 |
+        Location: Secunderabad, Telangana |
+        LinkedIn: <a href="https://www.linkedin.com/in/vanna-thanuja-395050281">vanna-thanuja-395050281</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Objective</h2>
+    <p>Cybersecurity and Office 365 trainee aiming to strengthen endpoint security, identity, and email protection in a growth-focused team. Hands-on with Fortinet tools and Microsoft 365 administration, focused on clear documentation, automation, and resilient operations.</p>
+  </div>
+
+  <div class="section">
+    <h2>Experience</h2>
+    <div class="role">
+      <div>Cybersecurity Engineer (Trainee), Samite Solutions Pvt. Ltd.</div>
+      <div class="subtle">Apr 2025 – Present | Secunderabad, Telangana</div>
+    </div>
+    <ul>
+      <li>Office 365 administration: user provisioning, mailbox management, security policies, Conditional Access, basic email hygiene.</li>
+      <li>Fortinet: FortiGate (VPN, policy rules), FortiClient (endpoint protection), FortiAnalyzer (log review, dashboards).</li>
+      <li>Assisted in incident triage, log analysis, and ticket documentation; organized SOPs to reduce repeat queries.</li>
+      <li>Produced step-by-step guides for stakeholders to improve clarity and reduce turnaround time.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Education</h2>
+    <ul>
+      <li><strong>B.Tech in Computer Science & Engineering (Data Science)</strong> — Gates Institute of Technology, Gooty (JNTU-A), 2025 | 76.16%</li>
+      <li><strong>Intermediate</strong> — Narayana Junior College, Anantapur (Board of Intermediate Education), 2021 | 79%</li>
+      <li><strong>SSC</strong> — Keshava Reddy Concept School, Anantapur (Board of Secondary Education), 2019 | 92%</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Projects</h2>
+    <ul>
+      <li><strong>Appointment Booking Website (Tkinter + SQLite)</strong>: Python, Tkinter, Pandas, SQLite; calendar integration, form validation, CRUD; Flask/Django + HTML/CSS for web UI.</li>
+      <li><strong>Fake News Classification using NLP</strong>: Preprocessing, TF-IDF, classification models; improved accuracy through hyperparameter tuning.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Skills</h2>
+    <ul>
+      <li><strong>Security & admin:</strong> Cybersecurity fundamentals, Office 365 admin, Conditional Access, email security.</li>
+      <li><strong>Fortinet:</strong> FortiGate, FortiClient, FortiAnalyzer (VPN, endpoint, log analysis).</li>
+      <li><strong>Programming:</strong> Python, Pandas, Tkinter; basic Flask/Django.</li>
+      <li><strong>Web & DB:</strong> HTML/CSS, SQL, SQLite.</li>
+      <li><strong>Soft skills:</strong> Communication, teamwork, problem solving, documentation.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Certifications</h2>
+    <ul>
+      <li>Python Full Stack Certification — ExceLR</li>
+      <li>Python Web Developer — Infosys Foundation School for Employability</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Languages</h2>
+    <ul>
+      <li>Telugu: Native</li>
+      <li>English: Intermediate</li>
+      <li>Hindi: Beginner</li>
+    </ul>
+  </div>
+</body>
+</html>
